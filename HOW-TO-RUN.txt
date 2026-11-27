@@ -1,0 +1,89 @@
+HOW TO RUN THIS PROJECT
+=======================
+
+Project : AI Based Medical Report Analysis  (MedReport AI)
+Team    : K. Avani Reddy (2310030440), M. Kaushik Reddy (2310030277),
+          Shaik Afraz (2310030130)
+Guide   : Dr. Chirangeevi, Associate Professor
+Dept    : Computer Science and Engineering, KL Hyderabad Off Campus, Aziz Nagar
+
+
+QUICK START (Windows)
+---------------------
+
+1. Double-click  run.bat
+
+2. A black window opens and shows:
+
+       Local URL: http://localhost:8501
+
+3. Open Chrome or Edge and go to:   http://localhost:8501
+
+4. In the left sidebar click  "Continue as demo user"
+   (demo login is  demo / demo1234)
+
+5. Click  "Load sample report"  then  "Analyze Report"
+   -> 16 parameters detected, 11 flagged, overall HIGH
+
+6. Click  "Save to my history", then open  History  and  Dashboard
+   to show the saved report and the charts.
+
+To stop the app, close the black window (or press Ctrl+C in it).
+
+
+IF run.bat DOES NOT WORK
+------------------------
+
+Install the requirements once, then start manually:
+
+    python -m pip install -r requirements.txt
+    python -m streamlit run app.py
+
+If "python" is not found, try:
+
+    py -m pip install -r requirements.txt
+    py -m streamlit run app.py
+
+
+WHAT TO DEMO (suggested order)
+------------------------------
+
+1. Upload / paste a report       -> shows OCR + parameter extraction
+2. Parameter-by-parameter view   -> plain-language explanation per test
+3. Save to history               -> persistence
+4. Dashboard                     -> status + category charts, trend line
+5. Download analysis report      -> printable HTML summary
+
+
+THREE WAYS TO GIVE IT A REPORT
+------------------------------
+
+  a) Upload a PDF (text-based PDF is read directly; scanned PDF uses OCR)
+  b) Upload a PNG / JPG photo of a report (RapidOCR, no Tesseract install needed)
+  c) Paste the report text into the text box
+
+sample_report.txt in this folder contains synthetic demo data you can paste
+or upload if no real report is available.
+
+
+IMPORTANT
+---------
+
+- This is an educational decision-support tool. It is NOT a medical diagnosis.
+- Reference ranges are indicative adult values and vary by laboratory.
+- Use synthetic or anonymised reports only. No real patient records.
+
+
+WHAT IS INSIDE
+--------------
+
+  app.py               Streamlit interface (Analyze / History / Dashboard)
+  core/parameters.py   34 common lab tests: aliases, ranges, explanations
+  core/ocr.py          PDF text layer (pdfplumber) + RapidOCR for images
+  core/analyzer.py     extraction, range comparison, severity, suggestions
+  core/storage.py      SQLite users, reports and results
+  requirements.txt     Python dependencies
+  run.bat              one-click launcher
+  sample_report.txt    synthetic demo report
+  docs/                Review-1 presentation (PPTX)
+  README.md            full project documentation
