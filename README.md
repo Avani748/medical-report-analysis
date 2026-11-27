@@ -73,12 +73,10 @@ MedReportAI/
 A free Cloudflare quick tunnel can expose the local app without hosting or payment:
 
 ```bat
-C:/HERMES-BIZ/00-TOOLS/bin/cloudflared.exe tunnel --no-autoupdate --url http://127.0.0.1:8501
+cloudflared tunnel --no-autoupdate --url http://127.0.0.1:8501
 ```
 
 Copy the `https://*.trycloudflare.com` URL it prints. It is temporary — the URL changes when the tunnel stops or the PC restarts. Keep the Streamlit server running on port 8501. Use demo/synthetic data only; there is no password at the tunnel itself.
-
-Full notes: `C:/HERMES-BIZ/01-CEO/reports/PUBLIC-LIVE-DEMO-ACCESS-2026-11-22.md`.
 
 ## Important limitations
 
