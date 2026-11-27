@@ -1,0 +1,30 @@
+LABORATORY REPORT - SAMPLE DATA
+Report date: 2026-11-20
+
+COMPLETE BLOOD COUNT
+Hemoglobin: 10.8 g/dL
+RBC Count: 3.9 million/µL
+WBC Count: 7,200 /µL
+Platelets: 210,000 /µL
+Hematocrit: 33 %
+
+LIPID PROFILE
+Total Cholesterol: 238 mg/dL
+LDL Cholesterol: 158 mg/dL
+HDL Cholesterol: 38 mg/dL
+Triglycerides: 190 mg/dL
+
+METABOLIC
+Fasting Glucose: 126 mg/dL
+HbA1c: 6.4 %
+
+LIVER FUNCTION
+SGOT (AST): 32 U/L
+SGPT (ALT): 48 U/L
+
+KIDNEY FUNCTION
+Creatinine: 1.1 mg/dL
+Urea: 28 mg/dL
+
+VITAMINS
+Vitamin D: 18 ng/mL
