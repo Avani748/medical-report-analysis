@@ -85,5 +85,6 @@ WHAT IS INSIDE
   requirements.txt     Python dependencies
   run.bat              one-click launcher
   sample_report.txt    synthetic demo report
+  docs/screenshots/    screenshots of every screen in the app
   docs/                Review-1 presentation (PPTX)
   README.md            full project documentation

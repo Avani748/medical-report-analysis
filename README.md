@@ -57,7 +57,30 @@ MedReportAI/
     storage.py           SQLite users / reports / results
   data/
     medreport.db         Created automatically on first run
+  docs/
+    screenshots/         Screenshots of every screen in the app
+    ...Review 1.pptx     The review presentation
 ```
+
+## Screenshots
+
+Every screen is captured in `docs/screenshots/` from the running app using the
+synthetic `sample_report.txt` only — no real patient data is used or stored.
+
+| File | Screen |
+| --- | --- |
+| `00-overview-all-screens.png` | All screens on one sheet |
+| `01-landing.png` | Landing page (signed out) |
+| `02-analyze-empty.png` | Analyze page, signed in |
+| `03-analysis-result.png` | Analysis result with the risk banner |
+| `04-metrics-banner.png` | HIGH banner and the three metrics |
+| `05-parameter-detail.png` | Expanded per-parameter explanation |
+| `06-history.png` | Saved analysis history |
+| `07-dashboard.png` | Health dashboard with charts |
+| `08-trend-chart.png` | Parameter trend over time |
+| `09-downloadable-report.png` | The downloadable HTML report |
+| `10-mobile.png` | Mobile layout at 390 px |
+| `11-mobile-sidebar-open.png` | Mobile sidebar drawer |
 
 ## How it maps to the Review‑1 deck
 
